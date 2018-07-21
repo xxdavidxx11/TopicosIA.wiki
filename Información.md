@@ -99,7 +99,7 @@ Ejemplo de Entrada Evaluacion
 * CPU: Intel Core i5-6198DU, up to 2.8GHz
 * Memoria: 4Gb
 * Disco Duro: 500Gb
-* Sistema Operativo: Windows
+* Sistema Operativo: Ubuntu 16.04
 * Tarjeta de Video: NVIDIA GEFORCE 920MX
 
 ## Imagenes
