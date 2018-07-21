@@ -55,15 +55,15 @@ Para poder gestionar todos los datos asi como procesarlos, se creo la Clase
 `class DataGeneratorSeq(object)`
 
 ## Red Convusional Arquitectura
-*train_X,train_Y = Variables de Entrenamiento
-*test_X, test_Y = Variables de Testing de la información
-*epoch = Numero de veces que se realizara el entrenamiento
-*train_input = Variable de Entrada de Entrenamiento
-*train_input = Variable de Salida de Entrenamiento
-*bias = Bias de ingreso de los Datos
-*tf.contrib.rnn.LSTMCell = Funcion RNN para LSTM del Paper
-*tf.nn.dynamic_rnn = Entrenamiento de TensorFlow con la CNN
-*tf.train.AdamOptimizer(learning_rate) = Optimatizacion de los datos de Entrada
+* train_X,train_Y = Variables de Entrenamiento
+* test_X, test_Y = Variables de Testing de la información
+* epoch = Numero de veces que se realizara el entrenamiento
+* train_input = Variable de Entrada de Entrenamiento
+* train_input = Variable de Salida de Entrenamiento
+* bias = Bias de ingreso de los Datos
+* tf.contrib.rnn.LSTMCell = Funcion RNN para LSTM del Paper
+* tf.nn.dynamic_rnn = Entrenamiento de TensorFlow con la CNN
+* tf.train.AdamOptimizer(learning_rate) = Optimatizacion de los datos de Entrada
 
 
 ## Base de Datos
